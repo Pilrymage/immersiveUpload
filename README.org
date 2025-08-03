@@ -1,0 +1,17 @@
+* 自动字幕翻译
+
+基于 [[https://github.com/immersive-translate/immersive-translate][沉浸式翻译]] 网页插件版，
+使用 python selenium 上传文件，可以获得LLM翻译的优势。
+
+你需要：
+- 配置包含沉浸式翻译插件的 Firefox profile 并登录
+- 下载 python selenium
+
+** 部署
+
+#+BEGIN_SRC sh
+uv venv
+uv install selenium
+uv ./venv activate
+#+END_SRC
+
